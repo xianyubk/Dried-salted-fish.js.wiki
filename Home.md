@@ -1,0 +1,1 @@
+# 欢迎来到Dried-salted-fish.js（以下简称“fish.js”）的维基业:)！
